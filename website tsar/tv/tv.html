@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive TV</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="tv-container">
+        <!-- TV Frame -->
+        <img src="tv.png" alt="TV Frame" class="tv-frame">
+
+        <!-- Buttons -->
+        <img src="volume-up.png" alt="Volume Up" class="button vol-up" onclick="adjustVolume('up')">
+        <img src="volume-down.png" alt="Volume Down" class="button vol-down" onclick="adjustVolume('down')">
+        <img src="channel-up.png" alt="Channel Up" class="button ch-up" onclick="changeChannel('up')">
+        <img src="channel-down.png" alt="Channel Down" class="button ch-down" onclick="changeChannel('down')">
+        <img src="power-button.png" alt="Power" class="button power" onclick="togglePower()">
+        <img src="rec-button.png" alt="Record" class="button record" onclick="record()">
+        <img src="pause.png" alt="Pause" class="button pause" onclick="pauseContent()">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

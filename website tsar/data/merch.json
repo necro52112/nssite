@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "slug": "crimson-cipher-tee",
+      "name": "CRIMSON CIPHER TEE",
+      "price": "$35",
+      "status": "available",
+      "image": "/assets/images/merch/crimson-cipher-tee.jpg",
+      "description": "Blood-red cipher print on black cotton. Encrypted design visible only to those who know.",
+      "link": "#"
+    },
+    {
+      "slug": "necro-hoodie",
+      "name": "NECRO HOODIE",
+      "price": "$65",
+      "status": "available",
+      "image": "/assets/images/merch/necro-hoodie.jpg",
+      "description": "Oversized black hoodie with embroidered collective sigil. Heavyweight cotton blend.",
+      "link": "#"
+    },
+    {
+      "slug": "static-prophecy-poster",
+      "name": "STATIC PROPHECY POSTER",
+      "price": "$25",
+      "status": "coming_soon",
+      "image": "/assets/images/merch/static-prophecy-poster.jpg",
+      "description": "Limited edition art print. 18x24 inch heavyweight paper. Artist proof edition.",
+      "link": null
+    },
+    {
+      "slug": "transmission-sticker-pack",
+      "name": "TRANSMISSION STICKER PACK",
+      "price": "$15",
+      "status": "available",
+      "image": "/assets/images/merch/sticker-pack.jpg",
+      "description": "Set of 6 weatherproof vinyl stickers featuring collective symbols and artist logos.",
+      "link": "#"
+    },
+    {
+      "slug": "ritual-candle-set",
+      "name": "RITUAL CANDLE SET",
+      "price": "$40",
+      "status": "coming_soon",
+      "image": "/assets/images/merch/ritual-candles.jpg",
+      "description": "Hand-poured black candles infused with rare oils. For ceremonial use only.",
+      "link": null
+    },
+    {
+      "slug": "frequency-usb",
+      "name": "ENCRYPTED FREQUENCY USB",
+      "price": "$20",
+      "status": "available",
+      "image": "/assets/images/merch/frequency-usb.jpg",
+      "description": "USB drive containing exclusive unreleased tracks and hidden transmissions.",
+      "link": "#"
+    }
+  ]
+}

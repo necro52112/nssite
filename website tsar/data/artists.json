@@ -1,0 +1,40 @@
+{
+  "artists": [
+    {
+      "slug": "tsaruicide",
+      "name": "Tsaruicide",
+      "avatar": "/assets/images/artists/tsaruicide.jpg",
+      "bio": "Producer/MC. Dark trap, industrial. Encrypted transmissions from the void.",
+      "links": {
+        "site": "#",
+        "instagram": "#",
+        "youtube": "#"
+      },
+      "tags": ["trap", "industrial", "experimental"]
+    },
+    {
+      "slug": "necromancer",
+      "name": "Necromancer",
+      "avatar": "/assets/images/artists/necromancer.jpg",
+      "bio": "Ritual ambient. Channeling ancient frequencies through modern decay.",
+      "links": {
+        "site": "#",
+        "instagram": "#",
+        "soundcloud": "#"
+      },
+      "tags": ["ambient", "ritual", "dark"]
+    },
+    {
+      "slug": "void-prophet",
+      "name": "Void Prophet",
+      "avatar": "/assets/images/artists/void-prophet.jpg",
+      "bio": "Harsh noise architect. Building cathedrals from static and screams.",
+      "links": {
+        "site": "#",
+        "bandcamp": "#",
+        "instagram": "#"
+      },
+      "tags": ["noise", "harsh", "experimental"]
+    }
+  ]
+}

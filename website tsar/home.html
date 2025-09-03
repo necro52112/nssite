@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NecroSociety - Dark music collective featuring underground artists, cryptic visuals, and exclusive releases">
+    <meta property="og:title" content="NecroSociety - Main Archive">
+    <meta property="og:description" content="Enter the transmission. Dark music collective.">
+    <meta property="og:image" content="/assets/images/og-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>NecroSociety - Main Archive</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to content</a>
+    
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="blood-splatter" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    
+    <header class="site-header">
+        <nav class="main-nav" role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <a href="/" class="nav-logo">
+                    <span class="glitch" data-text="NECROSOCIETY">NECROSOCIETY</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="/home.html" class="nav-link active">HOME</a></li>
+                    <li><a href="/" class="nav-link">TV HUB</a></li>
+                    <li><a href="/artists/" class="nav-link">ARTISTS</a></li>
+                    <li><a href="/videos/" class="nav-link">VIDEOS</a></li>
+                    <li><a href="/wiki/" class="nav-link">WIKI</a></li>
+                    <li><a href="/merch/" class="nav-link">MERCH</a></li>
+                    <li><a href="/about/" class="nav-link">ABOUT</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+    <main id="main-content">
+        <section class="hero">
+            <div class="hero-background">
+                <div class="hero-video-container">
+                    <video autoplay muted loop playsinline poster="/assets/images/hero-poster.jpg">
+                        <source src="/assets/video/hero-loop.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <h1 class="hero-title glitch" data-text="TRANSMISSION ACTIVE">TRANSMISSION ACTIVE</h1>
+                    <p class="hero-subtitle">DECRYPT THE SIGNAL. JOIN THE COLLECTIVE.</p>
+                    <div class="hero-actions">
+                        <a href="/" class="button button-primary">ENTER TV HUB</a>
+                        <a href="/videos/" class="button button-secondary">VIEW TRANSMISSIONS</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section latest-releases">
+            <div class="container">
+                <h2 class="section-title">LATEST TRANSMISSIONS</h2>
+                <div class="releases-grid" id="latest-releases">
+                </div>
+                <div class="section-footer">
+                    <a href="/videos/" class="button">ALL TRANSMISSIONS →</a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section news-updates">
+            <div class="container">
+                <h2 class="section-title">ENCRYPTED MESSAGES</h2>
+                <div class="news-grid">
+                    <article class="news-item">
+                        <time class="news-date" datetime="2025-09-01">SEP 01 2025</time>
+                        <h3 class="news-title">NEW ARTIST: VOID PROPHET</h3>
+                        <p class="news-excerpt">The architect of harsh noise joins the collective. First transmission scheduled for October 31.</p>
+                        <a href="#" class="news-link">DECRYPT MESSAGE →</a>
+                    </article>
+                    <article class="news-item">
+                        <time class="news-date" datetime="2025-08-15">AUG 15 2025</time>
+                        <h3 class="news-title">RITUAL 001 NOW LIVE</h3>
+                        <p class="news-excerpt">Necromancer's debut ritual is complete. Channel the ancient frequencies.</p>
+                        <a href="#" class="news-link">DECRYPT MESSAGE →</a>
+                    </article>
+                    <article class="news-item">
+                        <time class="news-date" datetime="2025-07-30">JUL 30 2025</time>
+                        <h3 class="news-title">MERCH DROP: CRIMSON COLLECTION</h3>
+                        <p class="news-excerpt">Limited edition prints and artifacts. Available until the blood moon rises.</p>
+                        <a href="/merch/" class="news-link">DECRYPT MESSAGE →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section featured-artists">
+            <div class="container">
+                <h2 class="section-title">ACTIVE CHANNELS</h2>
+                <div class="artists-preview" id="featured-artists">
+                </div>
+                <div class="section-footer">
+                    <a href="/artists/" class="button">ALL CHANNELS →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-copyright">© 2025 NECROSOCIETY. ALL TRANSMISSIONS ENCRYPTED.</p>
+                <nav class="footer-nav">
+                    <a href="/legal/">LEGAL</a>
+                    <a href="/about/#contact">CONTACT</a>
+                    <a href="#" rel="noopener noreferrer">SIGNAL</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/data.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script src="js/nav.js" defer></script>
+</body>
+</html>

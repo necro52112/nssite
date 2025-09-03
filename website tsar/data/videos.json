@@ -1,0 +1,70 @@
+{
+  "videos": [
+    {
+      "slug": "blood-in-the-keep",
+      "title": "BLOOD IN THE KEEP",
+      "artist_slug": "tsaruicide",
+      "status": "preview",
+      "preview_src": "/assets/video/blood-in-the-keep-preview.mp4",
+      "full_src": "/assets/video/blood-in-the-keep-full.mp4",
+      "poster": "/assets/images/posters/blood-in-the-keep.jpg",
+      "duration": 242,
+      "release_date": "2025-10-15"
+    },
+    {
+      "slug": "ritual-001",
+      "title": "RITUAL 001: AWAKENING",
+      "artist_slug": "necromancer",
+      "status": "released",
+      "preview_src": "/assets/video/ritual-001-preview.mp4",
+      "full_src": "/assets/video/ritual-001-full.mp4",
+      "poster": "/assets/images/posters/ritual-001.jpg",
+      "duration": 360,
+      "release_date": "2025-08-01"
+    },
+    {
+      "slug": "static-prophecy",
+      "title": "STATIC PROPHECY",
+      "artist_slug": "void-prophet",
+      "status": "coming_soon",
+      "preview_src": null,
+      "full_src": null,
+      "poster": "/assets/images/posters/static-prophecy.jpg",
+      "duration": null,
+      "release_date": "2025-11-30"
+    },
+    {
+      "slug": "crimson-transmission",
+      "title": "CRIMSON TRANSMISSION",
+      "artist_slug": "tsaruicide",
+      "status": "released",
+      "preview_src": "/assets/video/crimson-transmission-preview.mp4",
+      "full_src": "/assets/video/crimson-transmission-full.mp4",
+      "poster": "/assets/images/posters/crimson-transmission.jpg",
+      "duration": 195,
+      "release_date": "2025-07-15"
+    },
+    {
+      "slug": "void-echo",
+      "title": "VOID ECHO",
+      "artist_slug": "void-prophet",
+      "status": "preview",
+      "preview_src": "/assets/video/void-echo-preview.mp4",
+      "full_src": "/assets/video/void-echo-full.mp4",
+      "poster": "/assets/images/posters/void-echo.jpg",
+      "duration": 280,
+      "release_date": "2025-10-31"
+    },
+    {
+      "slug": "necro-cipher",
+      "title": "NECRO CIPHER",
+      "artist_slug": "necromancer",
+      "status": "coming_soon",
+      "preview_src": null,
+      "full_src": null,
+      "poster": "/assets/images/posters/necro-cipher.jpg",
+      "duration": null,
+      "release_date": "2025-12-21"
+    }
+  ]
+}

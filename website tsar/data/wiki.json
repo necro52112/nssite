@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "slug": "lore",
+      "name": "Collective Lore",
+      "description": "Origins, rituals, and encrypted histories",
+      "articles": [
+        {
+          "slug": "founding-ritual",
+          "title": "The Founding Ritual",
+          "excerpt": "How the collective was born from static and shadow",
+          "date": "2025-01-15"
+        },
+        {
+          "slug": "transmission-protocols",
+          "title": "Transmission Protocols",
+          "excerpt": "Decrypting the signal frequency methods",
+          "date": "2025-02-01"
+        }
+      ]
+    },
+    {
+      "slug": "symbols",
+      "name": "Sacred Symbols",
+      "description": "Iconography and hidden meanings within transmissions",
+      "articles": [
+        {
+          "slug": "blood-cipher",
+          "title": "The Blood Cipher",
+          "excerpt": "Decoding the crimson symbols in our visual language",
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "slug": "members",
+      "name": "Channel Archives",
+      "description": "Profiles and histories of active transmitters",
+      "articles": [
+        {
+          "slug": "tsaruicide-origins",
+          "title": "Tsaruicide: Origin Signal",
+          "excerpt": "The first transmission from the industrial void",
+          "date": "2025-03-01"
+        }
+      ]
+    }
+  ]
+}

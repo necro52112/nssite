@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NecroSociety Videos - All transmissions from the dark collective">
+    <meta property="og:title" content="NecroSociety - Transmissions">
+    <meta property="og:description" content="Browse all encrypted transmissions.">
+    <meta property="og:image" content="/assets/images/og-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>NecroSociety - Transmissions</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/videos.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to content</a>
+    
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="blood-splatter" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    
+    <header class="site-header">
+        <nav class="main-nav" role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <a href="/" class="nav-logo">
+                    <span class="glitch" data-text="NECROSOCIETY">NECROSOCIETY</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="/home.html" class="nav-link">HOME</a></li>
+                    <li><a href="/" class="nav-link">TV HUB</a></li>
+                    <li><a href="/artists/" class="nav-link">ARTISTS</a></li>
+                    <li><a href="/videos/" class="nav-link active">VIDEOS</a></li>
+                    <li><a href="/wiki/" class="nav-link">WIKI</a></li>
+                    <li><a href="/merch/" class="nav-link">MERCH</a></li>
+                    <li><a href="/about/" class="nav-link">ABOUT</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+    <main id="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title glitch" data-text="TRANSMISSIONS">TRANSMISSIONS</h1>
+                <p class="page-subtitle">DECRYPT THE SIGNAL</p>
+            </div>
+        </section>
+        
+        <section class="section videos-section">
+            <div class="container">
+                <div class="filter-controls" role="group" aria-label="Filter videos">
+                    <button class="filter-button active" data-filter="all" aria-pressed="true">ALL</button>
+                    <button class="filter-button" data-filter="released" aria-pressed="false">RELEASED</button>
+                    <button class="filter-button" data-filter="preview" aria-pressed="false">PREVIEWS</button>
+                    <button class="filter-button" data-filter="coming_soon" aria-pressed="false">COMING SOON</button>
+                </div>
+                
+                <div class="videos-grid" id="videos-grid">
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-copyright">© 2025 NECROSOCIETY. ALL TRANSMISSIONS ENCRYPTED.</p>
+                <nav class="footer-nav">
+                    <a href="/legal/">LEGAL</a>
+                    <a href="/about/#contact">CONTACT</a>
+                    <a href="#" rel="noopener noreferrer">SIGNAL</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="/js/data.js" defer></script>
+    <script src="/js/videos.js" defer></script>
+    <script src="/js/filter.js" defer></script>
+    <script src="/js/nav.js" defer></script>
+</body>
+</html>

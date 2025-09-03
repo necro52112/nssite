@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NecroSociety - Dark music collective featuring underground artists, cryptic visuals, and exclusive releases">
+    <meta property="og:title" content="NecroSociety TV Hub">
+    <meta property="og:description" content="Enter the transmission. Dark music collective.">
+    <meta property="og:image" content="/assets/images/og-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>NecroSociety - TV Hub</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/tv.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to content</a>
+    
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="blood-splatter" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    
+    <main id="main-content" class="tv-hub">
+        <div class="container">
+            <header class="tv-hub-header">
+                <h1 class="glitch" data-text="NECROSOCIETY">NECROSOCIETY</h1>
+                <p class="glow-text">SELECT CHANNEL FOR TRANSMISSION</p>
+            </header>
+            
+            <div class="tv-grid" id="tv-grid" role="grid" aria-label="TV channels">
+            </div>
+            
+            <div class="text-center">
+                <a href="home.html" class="main-home-button">
+                    <span>ENTER MAIN ARCHIVE</span>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </div>
+    </main>
+    
+    <div id="video-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-overlay" data-modal-close></div>
+        <div class="modal-content crt-effect">
+            <button class="modal-close" data-modal-close aria-label="Close modal">
+                <span aria-hidden="true">×</span>
+            </button>
+            <div class="modal-body">
+                <div class="video-container" id="modal-video-container">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title" class="modal-title"></h2>
+                    <p id="modal-artist" class="modal-artist"></p>
+                    <div class="modal-actions">
+                        <a id="modal-video-link" href="#" class="button">VIEW FULL TRANSMISSION</a>
+                        <a id="modal-artist-link" href="#" class="button">ARTIST DOSSIER</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <audio id="ambient-audio" loop preload="auto">
+        <source src="/assets/audio/ambient-dark.mp3" type="audio/mpeg">
+    </audio>
+    
+    <button id="audio-toggle" class="audio-toggle" aria-label="Toggle audio" aria-pressed="false">
+        <span class="audio-icon" aria-hidden="true">🔇</span>
+        <span class="sr-only">Audio is muted</span>
+    </button>
+    
+    <script src="js/data.js" defer></script>
+    <script src="js/tv.js" defer></script>
+    <script src="js/audio.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+/* Reset Body */
+body {
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    flex-direction: column;
+    padding-top: 130px; /* Adjust padding to move the TV */
+}
+
+/* TV Container */
+.tv-container {
+    position: relative;
+    width: 900px; /* TV size */
+    height: auto;
+    margin: 0 auto; /* Ensure centered horizontally */
+}
+
+/* TV Frame */
+.tv-frame {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Buttons */
+.button {
+    position: absolute;
+    background: none;
+    cursor: pointer;
+    width: 80px; /* Button size */
+    height: 40px;
+    z-index: 10; /* Ensure buttons are above the TV frame */
+    border: 2px solid rgba(255, 255, 255, 0.5); /* Add visible outline to debug placement */
+}
+
+/* Button Positions (aligned precisely with the TV) */
+.vol-up {
+    top: 550px; /* Adjusted to match TV position */
+    left: 200px; /* Button placement relative to the container */
+}
+
+.vol-down {
+    top: 600px;
+    left: 200px;
+}
+
+.ch-up {
+    top: 550px;
+    left: 400px;
+}
+
+.ch-down {
+    top: 600px;
+    left: 400px;
+}
+
+.power {
+    top: 550px;
+    left: 600px;
+}
+
+.record {
+    top: 600px;
+    left: 700px;
+}
+
+.pause {
+    top: 600px;
+    left: 800px;
+}
+
+/* Hover Effect */
+.button:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+    border-color: white;
+}
